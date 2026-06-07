@@ -15,7 +15,7 @@ package.json             # generic Eleventy 3.x scaffold deps/scripts
 .eleventy.js             # passthrough copy, collections, image shortcode (genericized)
 src/                     # scaffold: layout, CSS tokens, page stubs, content folders
 .digido/                 # SPEC / DESIGN_BRIEF / ROADMAP / STATE templates
-.claude/skills/          # 10 curated skills (see below)
+.claude/skills/          # 11 curated skills (see below)
 tools/                   # portable scraper + screenshot tool, self-contained
 ```
 
@@ -45,6 +45,9 @@ core to the DiGido workflow:
 
 **DiGido core workflow:**
 - `specifications`, `Planner`, `executor`, `codebase-mapper`, `verifier`, `skill-advisor`
+
+**Meta / testing:**
+- `two-hats-tester` - run-and-fix protocol for dry-running a skill, command, or doc flow (like this one) and patching friction at the source as you find it
 
 **Left out deliberately:** `architect-mirror`, `context-health-monitor`, `error-triage`,
 `add-free-resource`, `publish-blog-post` - either project-scale-dependent (only earn their

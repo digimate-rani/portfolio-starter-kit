@@ -14,9 +14,14 @@ a website" and "I understand how my site is put together and why."
 **What happens:** Clone this kit into a new project folder. If the client has an existing
 site, run the scraper against it to pull a content/structure baseline.
 
+Two independent tools live in `tools/` — the scraper (Python, used now) and a screenshot
+tool (Node, used later in Stage 3). Set up both now so Stage 3 isn't blocked later (full
+details in `tools/TOOLS-SETUP.md`):
+
 ```bash
 cd tools
 pip install -r requirements.txt && playwright install chromium
+npm install
 python scrape-site.py https://client-existing-site.com
 ```
 
