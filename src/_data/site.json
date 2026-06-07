@@ -1,0 +1,26 @@
+{
+  "name": "Client Name",
+  "tagline": "One-line positioning statement",
+  "description": "Short site description used for SEO meta tags and structured data.",
+  "url": "https://example.com",
+  "logo": "/images/brand/logo.png",
+  "og_image": "/images/brand/og-image.jpg",
+  "colors": {
+    "comment": "Fill in from DESIGN_BRIEF.md - these map to the :root tokens in style.css",
+    "black": "#0D0D0D",
+    "dark": "#1a1a1a",
+    "mid": "#555555",
+    "light": "#999999",
+    "border": "#e6e6e6",
+    "bg": "#ffffff"
+  },
+  "contact": {
+    "email": "hello@example.com",
+    "phone": "",
+    "whatsapp": "",
+    "linkedin": ""
+  },
+  "analytics": {
+    "plausible_domain": ""
+  }
+}

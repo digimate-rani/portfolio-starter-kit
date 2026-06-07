@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+title: "Blog - {{ site.name }}"
+description: "Articles and writing by {{ site.name }}."
+---
+<section class="page-header">
+  <div class="container">
+    <p class="sec-tag">Blog</p>
+    <h1>Writing</h1>
+  </div>
+</section>
+
+<section class="blog-list">
+  <div class="container">
+    {% for post in collections.blog %}
+      <a class="blog-row" href="{{ post.url }}">
+        <span class="blog-date">{{ post.data.date | postDate }}</span>
+        <span class="blog-title">{{ post.data.title }}</span>
+        <span class="blog-desc">{{ post.data.description }}</span>
+      </a>
+    {% else %}
+      <p>No posts published yet. Add markdown files to <code>src/blog/</code>.</p>
+    {% endfor %}
+  </div>
+</section>

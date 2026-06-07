@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: "Contact - {{ site.name }}"
+description: "Get in touch with {{ site.name }}."
+---
+<section class="page-header">
+  <div class="container">
+    <p class="sec-tag">Contact</p>
+    <h1>Let's talk</h1>
+  </div>
+</section>
+
+<section class="contact-block">
+  <div class="container">
+    <p>No contact form - email and calendar link only.</p>
+    {% if site.contact.email %}<p><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>{% endif %}
+    <p><a href="#calendly" class="btn-outline">Book a call</a></p>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-starter-kit-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable Playwright screenshot tool for the starter kit - independent of any global install.",
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+title: "Workshops - {{ site.name }}"
+description: "Workshops and training led by {{ site.name }}."
+---
+<section class="page-header">
+  <div class="container">
+    <p class="sec-tag">Workshops</p>
+    <h1>Hands-on training sessions</h1>
+  </div>
+</section>
+
+<section class="workshops-list">
+  <div class="container">
+    {% for workshop in collections.workshops %}
+      <article class="workshop-card">
+        <h2>{{ workshop.data.title }}</h2>
+        <p>{{ workshop.data.description }}</p>
+      </article>
+    {% else %}
+      <p>No workshops published yet. Add markdown files to <code>src/workshops/</code>.</p>
+    {% endfor %}
+  </div>
+</section>
